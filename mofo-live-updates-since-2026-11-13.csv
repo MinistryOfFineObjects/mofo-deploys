@@ -1,2 +1,3 @@
 live_snapshot_time_utc,live_snapshot_time_et,overview,overview_source,deployment_time_status
 2026-11-15T17:42:48.117Z,2026-11-15 12:42:48 EST,"Added a full checkout order confirmation with amount, email, shipping details and a continue-shopping link; introduced customer-facing order status labels on orders and PDFs; updated product search metadata.",Inferred from consecutive saved Live app versions,Exact deploy time not independently verified
+2026-11-15T21:32:55.185Z,2026-11-15 16:32:55 EST,Added Gaming Tables to the product subcategories.,Inferred from consecutive saved Live app versions,Exact deploy time not independently verified
