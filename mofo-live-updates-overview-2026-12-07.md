@@ -1,0 +1,18 @@
+# MOFO Live updates since the last GitHub export
+
+Reviewed on December 7, 2026.
+
+## Checkpoint and evidence
+
+The GitHub repository already contains the previous 10-row export, ending November 13, 2026 at 09:24 ET. This report excludes those entries. The repository was read at commit 6f0b9c04894da30e96c0cb3d074e582890148353.
+
+There is 1 newer saved Live version. Each overview was inferred by comparing a saved version with its immediate predecessor, beginning with the last exported version. No separate deployment messages were available from this history. These are observed Live app changes, not a verified count of deployment events.
+
+All times below are Live snapshot sync times in US Eastern Standard Time (EST), not independently verified deployment times. Changes may have gone live before they were captured. This export covers saved history available through December 7, 2026 at 09:43:23 EST; it cannot establish completeness of unsaved deployment history.
+
+## Updates
+
+### 2026-11-15 12:42:48 EST
+
+Added a full checkout order confirmation with amount, email, shipping details and a continue-shopping link; introduced customer-facing order status labels on orders and PDFs; updated product search metadata.
+
