@@ -6,7 +6,7 @@ Reviewed on December 7, 2026.
 
 The GitHub repository already contains the previous 10-row export, ending November 13, 2026 at 09:24 ET. This report excludes those entries. The repository was read at commit 6f0b9c04894da30e96c0cb3d074e582890148353.
 
-There are 5 newer saved Live versions. Each overview was inferred by comparing a saved version with its immediate predecessor, beginning with the last exported version. No separate deployment messages were available from this history. These are observed Live app changes, not a verified count of deployment events.
+There are 6 newer saved Live versions. Each overview was inferred by comparing a saved version with its immediate predecessor, beginning with the last exported version. No separate deployment messages were available from this history. These are observed Live app changes, not a verified count of deployment events.
 
 All times below are Live snapshot sync times in US Eastern Standard Time (EST), not independently verified deployment times. Changes may have gone live before they were captured. This export covers saved history available through December 7, 2026 at 09:43:23 EST; it cannot establish completeness of unsaved deployment history.
 
@@ -31,4 +31,8 @@ Added an admin action to mark listed products active in the system and replaced 
 ### 2026-11-18 13:14:29 EST
 
 Added a workflow to repair missing product hero images, revised hero-image and CSV image-import handling, and trimmed product-title overrides on category cards.
+
+### 2026-11-19 14:07:21 EST
+
+Added a Connect MOFO to Claude guide covering setup, product discovery, trade-account pricing authorization, example prompts and troubleshooting.
 
