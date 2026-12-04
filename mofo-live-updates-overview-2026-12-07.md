@@ -6,7 +6,7 @@ Reviewed on December 7, 2026.
 
 The GitHub repository already contains the previous 10-row export, ending November 13, 2026 at 09:24 ET. This report excludes those entries. The repository was read at commit 6f0b9c04894da30e96c0cb3d074e582890148353.
 
-There are 15 newer saved Live versions. Each overview was inferred by comparing a saved version with its immediate predecessor, beginning with the last exported version. No separate deployment messages were available from this history. These are observed Live app changes, not a verified count of deployment events.
+There are 16 newer saved Live versions. Each overview was inferred by comparing a saved version with its immediate predecessor, beginning with the last exported version. No separate deployment messages were available from this history. These are observed Live app changes, not a verified count of deployment events.
 
 All times below are Live snapshot sync times in US Eastern Standard Time (EST), not independently verified deployment times. Changes may have gone live before they were captured. This export covers saved history available through December 7, 2026 at 09:43:23 EST; it cannot establish completeness of unsaved deployment history.
 
@@ -71,4 +71,8 @@ Added Google Ads email-verification conversion reporting and click attribution; 
 ### 2026-12-03 19:16:23 EST
 
 Adjusted related-product title boxes on the product page to remove their fixed height and reduce their minimum height.
+
+### 2026-12-03 19:17:21 EST
+
+Refined the preceding product-title layout change by restoring fit-to-content height with a 30-pixel minimum.
 
